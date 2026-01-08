@@ -451,21 +451,21 @@
             document.getElementById('dpad-right').addEventListener('touchstart', (e) => { e.preventDefault(); keys.right = true; });
             document.getElementById('dpad-right').addEventListener('touchend', (e) => { e.preventDefault(); keys.right = false; });
 
-            document.getElementById('btn-a').addEventListener('mousedown', () => { 
+            document.getElementById('btn-a').addEventListener('mousedown', () => {
                 if (canJump && isGrounded) {
                     keys.jump = true;
-                    playerVelocity.y = 0.25;
+                    playerVelocity.y = 0.3;
                     isGrounded = false;
                     canJump = false;
                 }
             });
             document.getElementById('btn-a').addEventListener('mouseup', () => { keys.jump = false; canJump = true; });
             document.getElementById('btn-a').addEventListener('mouseleave', () => { keys.jump = false; canJump = true; });
-            document.getElementById('btn-a').addEventListener('touchstart', (e) => { 
+            document.getElementById('btn-a').addEventListener('touchstart', (e) => {
                 e.preventDefault();
                 if (canJump && isGrounded) {
                     keys.jump = true;
-                    playerVelocity.y = 0.25;
+                    playerVelocity.y = 0.3;
                     isGrounded = false;
                     canJump = false;
                 }
@@ -703,7 +703,7 @@
             if (e.code === 'ArrowRight' || e.code === 'KeyD') keys.right = true;
             if (e.code === 'Space' && canJump && isGrounded) {
                 keys.jump = true;
-                playerVelocity.y = 0.25;
+                playerVelocity.y = 0.3;
                 isGrounded = false;
                 canJump = false;
             }
